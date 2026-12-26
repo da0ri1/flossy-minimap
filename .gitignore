@@ -1,0 +1,13 @@
+android/.gradle/
+**/build/
+**/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+.env*
+*.log
+.idea/
+.vscode/
+.DS_Store
+node_modules/
